@@ -7,10 +7,11 @@
             "type": "al",
             "environmentType": "Sandbox",
             "environmentName": "SandboxDev",
-            "startupObjectId": 22,
+            "startupObjectId": 50110, //50111 para el segundo ejercicio
             "startupObjectType": "Page",
             "breakOnError": "All",
-            "launchBrowser": true
+            "launchBrowser": true,
+            
         }
     ]
 }
