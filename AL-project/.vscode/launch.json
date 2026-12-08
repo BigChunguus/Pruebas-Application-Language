@@ -6,12 +6,42 @@
             "request": "launch",
             "type": "al",
             "environmentType": "Sandbox",
-            "environmentName": "SandboxDev",
-            "startupObjectId": 50110, //50111 para el segundo ejercicio
+            "environmentName": "KOANITY_Learning",
+            "startupObjectId": 50110,
             "startupObjectType": "Page",
             "breakOnError": "All",
             "launchBrowser": true,
-            
+            "tenant": "abb0145e-00f9-4018-b87f-e08931b65a02"
+        },
+        {
+            "name": "AL: Generated Snapshot request",
+            "request": "snapshotInitialize",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "KOANITY_Learning",
+            "sessionId": 430388,
+            "breakOnNext": "WebClient",
+            "executionContext": "DebugAndProfile",
+            "tenant": "abb0145e-00f9-4018-b87f-e08931b65a02"
+        },
+        {
+            "name": "AL: Generated Attach request",
+            "request": "attach",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "KOANITY_Learning",
+            "sessionId": 430388,
+            "breakOnNext": "WebClient",
+            "breakOnError": "ExcludeTry",
+            "tenant": "abb0145e-00f9-4018-b87f-e08931b65a02"
+        },
+        {
+            "name": "AL: Generated Download Symbols request",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "KOANITY_Learning",
+            "tenant": "abb0145e-00f9-4018-b87f-e08931b65a02"
         }
     ]
 }

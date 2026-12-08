@@ -15,7 +15,7 @@ codeunit 50100 "Asignaciones Conversiones"
         MiEntero := 10;
 
         // Convierte el entero a decimal.
-        MiDecimal := Decimal(MiEntero);
+        MiDecimal := MiEntero;
 
         // Convierte el decimal a texto.
         MiTexto := Format(MiDecimal);

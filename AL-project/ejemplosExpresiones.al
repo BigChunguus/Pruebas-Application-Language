@@ -1,4 +1,4 @@
-codeunit 50211 "Ejemplos Expresiones"
+codeunit 50111 "Ejemplos Expresiones"
 {
     trigger OnRun()
     var

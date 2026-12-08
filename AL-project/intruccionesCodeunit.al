@@ -3,7 +3,7 @@
 /// Demuestra el uso de comentarios, documentación XML,
 /// regiones de código e instrucciones compuestas.
 /// </summary>
-codeunit 50210 Instrucciones
+codeunit 50110 Instrucciones
 {
     // #region Variables
     var

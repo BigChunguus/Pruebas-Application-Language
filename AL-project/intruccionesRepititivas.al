@@ -1,5 +1,5 @@
 
-page 50214 "Instrucciones Repetitivas"
+page 50124 "Instrucciones Repetitivas"
 {
     PageType = Card;
     ApplicationArea = All;

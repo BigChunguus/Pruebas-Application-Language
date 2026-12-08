@@ -1,5 +1,5 @@
 
-page 50213 "Condicionales"
+page 50113 "Condicionales"
 {
     PageType = Card;
     ApplicationArea = All;
