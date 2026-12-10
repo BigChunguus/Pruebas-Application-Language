@@ -144,7 +144,7 @@ codeunit 50206 "Funciones Listas"
         // --------------------------------------------------
 
         // Prepara una lista con números repetidos.
-        MiListaEnteros.Clear();
+        Clear(MiListaEnteros);
         MiListaEnteros.Add(5);
         MiListaEnteros.Add(2);
         MiListaEnteros.Add(1);
