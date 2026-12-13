@@ -7,7 +7,7 @@
             "type": "al",
             "environmentType": "Sandbox",
             "environmentName": "KOANITY_Learning",
-            "startupObjectId": 50311,
+            "startupObjectId": 50402,
             "startupObjectType": "Page",
             "breakOnError": "All",
             "launchBrowser": true,
