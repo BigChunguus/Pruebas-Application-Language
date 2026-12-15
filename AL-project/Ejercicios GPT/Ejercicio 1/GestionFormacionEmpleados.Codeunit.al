@@ -38,6 +38,7 @@ codeunit 50413 "Gestión formación empleados"
     // Se comprueba que los datos del empleado sean válidos.
     procedure ValidarEmpleado(Empleado: Record Employee)
     begin
+
         if Empleado."Horas formación" < 0 then
             Error('Las horas de formación no pueden ser negativas.');
 
@@ -75,3 +76,5 @@ codeunit 50413 "Gestión formación empleados"
         exit(Resumen);
     end;
 }
+
+// ErrorField, TestField, TextConstant

@@ -15,12 +15,14 @@ table 50502 "Registro control producción"
         {
             Caption = 'Nº orden producción';
             DataClassification = CustomerContent;
+            TableRelation = "Production Order"."No.";
         }
 
         field(3; "Nº producto"; Code[20])
         {
             Caption = 'Nº producto';
             DataClassification = CustomerContent;
+            TableRelation = Item."No.";
         }
 
         field(4; "Cantidad prevista"; Decimal)
@@ -48,7 +50,7 @@ table 50502 "Registro control producción"
             DataClassification = CustomerContent;
         }
 
-        field(8; Observaciones; Text[250])
+        field(8; Observaciones; Text[500])
         {
             Caption = 'Observaciones';
             DataClassification = CustomerContent;
