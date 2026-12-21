@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2"
+    xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file datatype="xml"
+        source-language="en-US"
+        target-language="es-ES"
+        original="DataTypes">
+        <body>
+            <group id="body">
+                <trans-unit id="Page 3312524926 - Property 2879900210" xml:space="preserve">
+                    <source>Basic Translation Page</source>
+                    <target>Página básica de traducción</target>
+                </trans-unit>
+                <trans-unit id="Page 3312524926 - Control 2445482498 - Property 2879900210" xml:space="preserve">
+                    <source>General Information</source>
+                    <target>Información general</target>
+                </trans-unit>
+                <trans-unit id="Page 3312524926 - Control 1881986821 - Property 2879900210" xml:space="preserve">
+                    <source>Customer Name</source>
+                    <target>Nombre del cliente</target>
+                </trans-unit>
+                <trans-unit id="Page 3312524926 - Control 1881986821 - Property 1295455071" xml:space="preserve">
+                    <source>Specifies the customer name.</source>
+                    <target>Especifica el nombre del cliente.</target>
+                </trans-unit>
+                <trans-unit id="Page 1493670370 - Property 2879900210" xml:space="preserve">
+                    <source>Course Localization</source>
+                    <target>Localización del curso</target>
+                </trans-unit>
+                <trans-unit id="Page 1493670370 - Control 2445482498 - Property 2879900210" xml:space="preserve">
+                    <source>Course Information</source>
+                    <target>Información del curso</target>
+                </trans-unit>
+                <trans-unit id="Page 1493670370 - Control 3004954119 - Property 1295455071" xml:space="preserve">
+                    <source>Specifies the unique course code.</source>
+                    <target>Indica el código único del curso.</target>
+                </trans-unit>
+                <trans-unit id="Page 1493670370 - Control 2961552353 - Property 1295455071" xml:space="preserve">
+                    <source>Specifies the name displayed to course users.</source>
+                    <target>Indica el nombre que se muestra a los usuarios del curso.</target>
+                </trans-unit>
+                <trans-unit id="Page 1493670370 - Control 3461834954 - Property 1295455071" xml:space="preserve">
+                    <source>Describes the course content.</source>
+                    <target>Describe el contenido del curso.</target>
+                </trans-unit>
+                <trans-unit id="Page 38519349 - Property 2879900210" xml:space="preserve">
+                    <source>Multilanguage Example</source>
+                    <target>Ejemplo multilingüe</target>
+                </trans-unit>
+                <trans-unit id="Page 38519349 - NamedType 1286919902" xml:space="preserve">
+                    <source>Welcome to the course catalog.</source>
+                    <target>Te damos la bienvenida al catálogo de cursos.</target>
+                </trans-unit>
+                <trans-unit id="Page 38519349 - Control 1358710565 - Property 2879900210" xml:space="preserve">
+                    <source>Translation</source>
+                    <target>Traducción</target>
+                </trans-unit>
+                <trans-unit id="Page 38519349 - Control 3614794219 - Property 2879900210" xml:space="preserve">
+                    <source>Welcome Message</source>
+                    <target>Mensaje de bienvenida</target>
+                </trans-unit>
+                <trans-unit id="Page 38519349 - Control 3614794219 - Property 1295455071" xml:space="preserve">
+                    <source>Displays a translatable label.</source>
+                    <target>Muestra una etiqueta traducible.</target>
+                </trans-unit>
+                <trans-unit id="Table 3312848521 - Property 2879900210" xml:space="preserve">
+                    <source>Customer Overview</source>
+                    <target>Resumen de clientes</target>
+                </trans-unit>
+                <trans-unit id="Table 3312848521 - Field 883711285 - Property 2879900210" xml:space="preserve">
+                    <source>Entry No.</source>
+                    <target>N.º de movimiento</target>
+                </trans-unit>
+                <trans-unit id="Table 3312848521 - Field 4190130733 - Property 2879900210" xml:space="preserve">
+                    <source>Customer No.</source>
+                    <target>N.º de cliente</target>
+                </trans-unit>
+                <trans-unit id="Table 3312848521 - Field 1171137197 - Property 2879900210" xml:space="preserve">
+                    <source>Customer Name</source>
+                    <target>Nombre del cliente</target>
+                </trans-unit>
+                <trans-unit id="Table 3312848521 - Field 2720485332 - Property 2879900210" xml:space="preserve">
+                    <source>Source Code</source>
+                    <target>Código de origen</target>
+                </trans-unit>
+                <trans-unit id="Table 3312848521 - Field 636392376 - Property 2879900210" xml:space="preserve">
+                    <source>Amount</source>
+                    <target>Importe</target>
+                </trans-unit>
+                <trans-unit id="Table 3312848521 - Field 896323561 - Property 2879900210" xml:space="preserve">
+                    <source>Last Run Date</source>
+                    <target>Fecha de última ejecución</target>
+                </trans-unit>
+            </group>
+        </body>
+    </file>
+</xliff>
