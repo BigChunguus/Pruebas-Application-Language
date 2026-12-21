@@ -5,7 +5,7 @@ table 50450 "Jugadores"
 
     fields
     {
-        // Identificador antiguo / principal
+        // Identificador antiguo (problema)
         field(1; "ID"; Integer)
         {
             DataClassification = SystemMetadata;

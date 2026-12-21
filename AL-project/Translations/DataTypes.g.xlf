@@ -204,22 +204,22 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page Armstrong Card - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3312524926 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Basic Translation Page</source>
+          <source>Ejemplo básico de traducción</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Basic Translation Page - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3312524926 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>General Information</source>
+          <source>Información general</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Basic Translation Page - Control General - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3312524926 - Control 1881986821 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the customer name.</source>
+          <source>Indica el nombre del cliente.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Basic Translation Page - Control CustomerName - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 3312524926 - Control 1881986821 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Customer Name</source>
+          <source>Nombre del cliente</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Basic Translation Page - Control CustomerName - Property Caption</note>
         </trans-unit>

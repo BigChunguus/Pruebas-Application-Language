@@ -3,7 +3,7 @@ page 50115 "Basic Translation Page"
     PageType = Card;
     ApplicationArea = All;
     UsageCategory = Administration;
-    Caption = 'Basic Translation Page';
+    Caption = 'Ejemplo básico de traducción';
 
     layout
     {
@@ -11,13 +11,13 @@ page 50115 "Basic Translation Page"
         {
             group(General)
             {
-                Caption = 'General Information';
+                Caption = 'Información general';
 
                 field(CustomerName; CustomerName)
                 {
                     ApplicationArea = All;
-                    Caption = 'Customer Name';
-                    ToolTip = 'Specifies the customer name.';
+                    Caption = 'Nombre del cliente';
+                    ToolTip = 'Indica el nombre del cliente.';
                 }
             }
         }

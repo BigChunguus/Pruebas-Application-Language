@@ -1,97 +1,1893 @@
 <?xml version="1.0" encoding="utf-8"?>
-<xliff version="1.2"
-    xmlns="urn:oasis:names:tc:xliff:document:1.2">
-    <file datatype="xml"
-        source-language="en-US"
-        target-language="es-ES"
-        original="DataTypes">
-        <body>
-            <group id="body">
-                <trans-unit id="Page 3312524926 - Property 2879900210" xml:space="preserve">
-                    <source>Basic Translation Page</source>
-                    <target>Página básica de traducción</target>
-                </trans-unit>
-                <trans-unit id="Page 3312524926 - Control 2445482498 - Property 2879900210" xml:space="preserve">
-                    <source>General Information</source>
-                    <target>Información general</target>
-                </trans-unit>
-                <trans-unit id="Page 3312524926 - Control 1881986821 - Property 2879900210" xml:space="preserve">
-                    <source>Customer Name</source>
-                    <target>Nombre del cliente</target>
-                </trans-unit>
-                <trans-unit id="Page 3312524926 - Control 1881986821 - Property 1295455071" xml:space="preserve">
-                    <source>Specifies the customer name.</source>
-                    <target>Especifica el nombre del cliente.</target>
-                </trans-unit>
-                <trans-unit id="Page 1493670370 - Property 2879900210" xml:space="preserve">
-                    <source>Course Localization</source>
-                    <target>Localización del curso</target>
-                </trans-unit>
-                <trans-unit id="Page 1493670370 - Control 2445482498 - Property 2879900210" xml:space="preserve">
-                    <source>Course Information</source>
-                    <target>Información del curso</target>
-                </trans-unit>
-                <trans-unit id="Page 1493670370 - Control 3004954119 - Property 1295455071" xml:space="preserve">
-                    <source>Specifies the unique course code.</source>
-                    <target>Indica el código único del curso.</target>
-                </trans-unit>
-                <trans-unit id="Page 1493670370 - Control 2961552353 - Property 1295455071" xml:space="preserve">
-                    <source>Specifies the name displayed to course users.</source>
-                    <target>Indica el nombre que se muestra a los usuarios del curso.</target>
-                </trans-unit>
-                <trans-unit id="Page 1493670370 - Control 3461834954 - Property 1295455071" xml:space="preserve">
-                    <source>Describes the course content.</source>
-                    <target>Describe el contenido del curso.</target>
-                </trans-unit>
-                <trans-unit id="Page 38519349 - Property 2879900210" xml:space="preserve">
-                    <source>Multilanguage Example</source>
-                    <target>Ejemplo multilingüe</target>
-                </trans-unit>
-                <trans-unit id="Page 38519349 - NamedType 1286919902" xml:space="preserve">
-                    <source>Welcome to the course catalog.</source>
-                    <target>Te damos la bienvenida al catálogo de cursos.</target>
-                </trans-unit>
-                <trans-unit id="Page 38519349 - Control 1358710565 - Property 2879900210" xml:space="preserve">
-                    <source>Translation</source>
-                    <target>Traducción</target>
-                </trans-unit>
-                <trans-unit id="Page 38519349 - Control 3614794219 - Property 2879900210" xml:space="preserve">
-                    <source>Welcome Message</source>
-                    <target>Mensaje de bienvenida</target>
-                </trans-unit>
-                <trans-unit id="Page 38519349 - Control 3614794219 - Property 1295455071" xml:space="preserve">
-                    <source>Displays a translatable label.</source>
-                    <target>Muestra una etiqueta traducible.</target>
-                </trans-unit>
-                <trans-unit id="Table 3312848521 - Property 2879900210" xml:space="preserve">
-                    <source>Customer Overview</source>
-                    <target>Resumen de clientes</target>
-                </trans-unit>
-                <trans-unit id="Table 3312848521 - Field 883711285 - Property 2879900210" xml:space="preserve">
-                    <source>Entry No.</source>
-                    <target>N.º de movimiento</target>
-                </trans-unit>
-                <trans-unit id="Table 3312848521 - Field 4190130733 - Property 2879900210" xml:space="preserve">
-                    <source>Customer No.</source>
-                    <target>N.º de cliente</target>
-                </trans-unit>
-                <trans-unit id="Table 3312848521 - Field 1171137197 - Property 2879900210" xml:space="preserve">
-                    <source>Customer Name</source>
-                    <target>Nombre del cliente</target>
-                </trans-unit>
-                <trans-unit id="Table 3312848521 - Field 2720485332 - Property 2879900210" xml:space="preserve">
-                    <source>Source Code</source>
-                    <target>Código de origen</target>
-                </trans-unit>
-                <trans-unit id="Table 3312848521 - Field 636392376 - Property 2879900210" xml:space="preserve">
-                    <source>Amount</source>
-                    <target>Importe</target>
-                </trans-unit>
-                <trans-unit id="Table 3312848521 - Field 896323561 - Property 2879900210" xml:space="preserve">
-                    <source>Last Run Date</source>
-                    <target>Fecha de última ejecución</target>
-                </trans-unit>
-            </group>
-        </body>
-    </file>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="es-ES" original="DataTypes.g.xlf">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 3312848521 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Overview</source>
+          <target>Resumen de clientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Overview - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3312848521 - Field 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <target>Importe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Overview - Field Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3312848521 - Field 1171137197 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Name</source>
+          <target>Nombre de cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Overview - Field Customer Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3312848521 - Field 4190130733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target>N.º de cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Overview - Field Customer No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3312848521 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target>N.º de movimiento</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Overview - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3312848521 - Field 896323561 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Run Date</source>
+          <target>Fecha de última ejecución</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Overview - Field Last Run Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3312848521 - Field 2720485332 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Code</source>
+          <target>Código de origen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Overview - Field Source Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 568849370 - Field 3641927271 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ID</source>
+          <target>ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Jugadores - Field ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 568849370 - Field 814966011 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nombre</source>
+          <target>Nombre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Jugadores - Field Nombre - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 568849370 - Field 3487418462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posición</source>
+          <target>Posición</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Jugadores - Field Posición - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1755532541 - Field 3641927271 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ID</source>
+          <target>ID</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Jugadores CODE - Field ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1755532541 - Field 814966011 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nombre</source>
+          <target>Nombre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Jugadores CODE - Field Nombre - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1755532541 - Field 2930309378 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posición</source>
+          <target>Posición</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Jugadores CODE - Field Posicion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Course</source>
+          <target>Curso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 1090351696 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Active</source>
+          <target>Activo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Active - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <target>Código</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 964565567 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type</source>
+          <target>Tipo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Course Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descripción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 1637095154 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duration</source>
+          <target>Duración</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Duration - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 2825077820 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instructor Code</source>
+          <target>Código del instructor</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Instructor Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 1054423462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instructor Name</source>
+          <target>Nombre del instructor</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Instructor Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name</source>
+          <target>Nombre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 3635338911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Price</source>
+          <target>Precio</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table ML Course - Field Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Registro control producción</source>
+          <target>Registro control producción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Field 1222225162 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cantidad prevista</source>
+          <target>Cantidad prevista</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Field Cantidad prevista - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Field 2250043699 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha validación</source>
+          <target>Fecha validación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Field Fecha validación - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Field 1119425295 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº entrada</source>
+          <target>Nº entrada</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Field Nº entrada - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Field 2959832010 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº orden producción</source>
+          <target>Nº orden producción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Field Nº orden producción - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Field 3678990124 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº producto</source>
+          <target>Nº producto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Field Nº producto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Field 3687165909 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Observaciones</source>
+          <target>Observaciones</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Field Observaciones - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Field 1546832578 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Usuario</source>
+          <target>Usuario</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Field Usuario - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1396196784 - Field 3126183321 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Validación correcta</source>
+          <target>Validación correcta</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Registro control producción - Field Validación correcta - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2492514129 - Method 4284298332 - NamedType 4025705181" size-unit="char" translate="yes" xml:space="preserve">
+          <source>¿Desea continuar con la operación?</source>
+          <target>¿Desea continuar con la operación?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Funciones Dialogo - Method ConfirmarAccion - NamedType MensajeConfirmacion</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2492514129 - Method 4284298332 - NamedType 592293134" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ha confirmado la operación.</source>
+          <target>Ha confirmado la operación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Funciones Dialogo - Method ConfirmarAccion - NamedType MensajeAceptado</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2492514129 - Method 4284298332 - NamedType 2814866129" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ha cancelado la operación.</source>
+          <target>Ha cancelado la operación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Funciones Dialogo - Method ConfirmarAccion - NamedType MensajeCancelado</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2492514129 - Method 950769216 - NamedType 4047317197" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No se puede continuar porque se ha producido un error.</source>
+          <target>No se puede continuar porque se ha producido un error.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Funciones Dialogo - Method MostrarError - NamedType MensajeError</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2492514129 - Method 1082041825 - NamedType 172200249" size-unit="char" translate="yes" xml:space="preserve">
+          <source>El proceso se ha completado correctamente.</source>
+          <target>El proceso se ha completado correctamente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Funciones Dialogo - Method MostrarMensaje - NamedType MensajeInformativo</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2492514129 - Method 167186927 - NamedType 3235863510" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Procesando registros...\Estado: #1########</source>
+          <target>Procesando registros...\Estado: #1########</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Funciones Dialogo - Method MostrarProgreso - NamedType MensajeProgreso</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2492514129 - Method 167186927 - NamedType 3651804370" size-unit="char" translate="yes" xml:space="preserve">
+          <source>El procesamiento ha terminado.</source>
+          <target>El procesamiento ha terminado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Funciones Dialogo - Method MostrarProgreso - NamedType MensajeFinalizado</note>
+        </trans-unit>
+        <trans-unit id="Page 459232939 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Números de Armstrong</source>
+          <target>Números de Armstrong</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Armstrong Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3312524926 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ejemplo básico de traducción</source>
+          <target>Ejemplo básico de traducción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Basic Translation Page - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3312524926 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Información general</source>
+          <target>Información general</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Basic Translation Page - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3312524926 - Control 1881986821 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Indica el nombre del cliente.</source>
+          <target>Indica el nombre del cliente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Basic Translation Page - Control CustomerName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3312524926 - Control 1881986821 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nombre del cliente</source>
+          <target>Nombre del cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Basic Translation Page - Control CustomerName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculadora avanzada</source>
+          <target>Calculadora avanzada</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - NamedType 3378631471" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CALCULAR</source>
+          <target>CALCULAR</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - NamedType TextoBotonCalcular</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 1047900219 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculadora</source>
+          <target>Calculadora</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control Entrada - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 4202849873 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pulsa aquí para calcular el resultado.</source>
+          <target>Pulsa aquí para calcular el resultado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control BotonCalcular - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 2756874254 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Selecciona la operación que quieres realizar.</source>
+          <target>Selecciona la operación que quieres realizar.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control Operacion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 2756874254 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operación</source>
+          <target>Operación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control Operacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 2479292297 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el primer número de la operación.</source>
+          <target>Introduce el primer número de la operación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control PrimerNumero - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 2479292297 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primer número</source>
+          <target>Primer número</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control PrimerNumero - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 3089176081 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el segundo número de la operación.</source>
+          <target>Introduce el segundo número de la operación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control SegundoNumero - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 3089176081 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Segundo número</source>
+          <target>Segundo número</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control SegundoNumero - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 1252105676 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resultado</source>
+          <target>Resultado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control Resultados - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2998122397 - Control 500347829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resultado</source>
+          <target>Resultado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora avanzada - Control Resultado - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculadora presupuestos Alba</source>
+          <target>Calculadora presupuestos Alba</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - NamedType 3378631471" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CALCULAR</source>
+          <target>CALCULAR</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - NamedType TextoBotonCalcular</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 4090056727 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Datos del presupuesto</source>
+          <target>Datos del presupuesto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Datos - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 4202849873 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pulsa para calcular el resultado.</source>
+          <target>Pulsa para calcular el resultado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control BotonCalcular - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 2673828796 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el número de unidades.</source>
+          <target>Introduce el número de unidades.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Cantidad - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 2673828796 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cantidad</source>
+          <target>Cantidad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Cantidad - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 1335960224 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el porcentaje de descuento.</source>
+          <target>Introduce el porcentaje de descuento.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Descuento - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 1335960224 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descuento (%)</source>
+          <target>Descuento (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Descuento - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 3440566274 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el porcentaje de IVA.</source>
+          <target>Introduce el porcentaje de IVA.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control IVA - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 3440566274 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IVA (%)</source>
+          <target>IVA (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control IVA - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 2756874254 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Selecciona el cálculo que quieres realizar.</source>
+          <target>Selecciona el cálculo que quieres realizar.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Operacion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 2756874254 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operación</source>
+          <target>Operación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Operacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 3487414363 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el precio de una unidad.</source>
+          <target>Introduce el precio de una unidad.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control PrecioUnitario - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 3487414363 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Precio unitario</source>
+          <target>Precio unitario</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control PrecioUnitario - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 3703560442 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce los gastos de transporte de la línea.</source>
+          <target>Introduce los gastos de transporte de la línea.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Transporte - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 3703560442 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gastos de transporte</source>
+          <target>Gastos de transporte</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Transporte - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 410191734 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resultado</source>
+          <target>Resultado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control ResultadoPresupuesto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3532360230 - Control 500347829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Importe</source>
+          <target>Importe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora pres Alba.C - Control Resultado - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculadora presupuestos Alba</source>
+          <target>Calculadora presupuestos Alba</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - NamedType 3378631471" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CALCULAR</source>
+          <target>CALCULAR</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - NamedType TextoBotonCalcular</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 4090056727 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Datos del presupuesto</source>
+          <target>Datos del presupuesto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Datos - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 4202849873 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pulsa para calcular el resultado.</source>
+          <target>Pulsa para calcular el resultado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control BotonCalcular - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 2673828796 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el número de unidades.</source>
+          <target>Introduce el número de unidades.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Cantidad - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 2673828796 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cantidad</source>
+          <target>Cantidad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Cantidad - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 1335960224 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el porcentaje de descuento.</source>
+          <target>Introduce el porcentaje de descuento.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Descuento - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 1335960224 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descuento (%)</source>
+          <target>Descuento (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Descuento - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 3440566274 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el porcentaje de IVA.</source>
+          <target>Introduce el porcentaje de IVA.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control IVA - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 3440566274 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IVA (%)</source>
+          <target>IVA (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control IVA - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 2756874254 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Selecciona el cálculo que quieres realizar.</source>
+          <target>Selecciona el cálculo que quieres realizar.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Operacion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 2756874254 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operación</source>
+          <target>Operación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Operacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 3487414363 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el precio de una unidad.</source>
+          <target>Introduce el precio de una unidad.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control PrecioUnitario - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 3487414363 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Precio unitario</source>
+          <target>Precio unitario</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control PrecioUnitario - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 3703560442 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce los gastos de transporte de la línea.</source>
+          <target>Introduce los gastos de transporte de la línea.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Transporte - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 3703560442 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gastos de transporte</source>
+          <target>Gastos de transporte</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Transporte - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 410191734 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resultado</source>
+          <target>Resultado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control ResultadoPresupuesto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 22321515 - Control 500347829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Importe</source>
+          <target>Importe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calculadora presupuestos Alba - Control Resultado - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instrucciones Condicionales</source>
+          <target>Instrucciones Condicionales</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 1047900219 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entrada</source>
+          <target>Entrada</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Entrada - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 3024890209 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el primer número.</source>
+          <target>Introduce el primer número.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Numero1 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 3024890209 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primer número</source>
+          <target>Primer número</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Numero1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 2387193592 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce el segundo número.</source>
+          <target>Introduce el segundo número.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Numero2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 2387193592 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Segundo número</source>
+          <target>Segundo número</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Numero2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 2756874254 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Selecciona la operación que deseas realizar.</source>
+          <target>Selecciona la operación que deseas realizar.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Operacion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 2756874254 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operación</source>
+          <target>Operación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Operacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 3483483006 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resultado</source>
+          <target>[NAB: SUGGESTION]Resultado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Salida - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 1699394573 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Indica si el resultado es positivo, negativo o cero.</source>
+          <target>Indica si el resultado es positivo, negativo o cero.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Mensaje - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 1699394573 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Evaluación</source>
+          <target>Evaluación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Mensaje - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 500347829 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Muestra el resultado de la operación.</source>
+          <target>Muestra el resultado de la operación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Resultado - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Control 500347829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resultado</source>
+          <target>[NAB: SUGGESTION]Resultado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Control Resultado - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Action 1886212421 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Realiza la operación seleccionada.</source>
+          <target>Realiza la operación seleccionada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Action Ejecutar - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 843116833 - Action 1886212421 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ejecutar</source>
+          <target>Ejecutar</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Condicionales - Action Ejecutar - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1493670370 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Course Localization</source>
+          <target>Localización de cursos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Course Localization - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1493670370 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Course Information</source>
+          <target>Información del curso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Course Localization - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1493670370 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique course code.</source>
+          <target>Especifica el código único del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Course Localization - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1493670370 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Describes the course content.</source>
+          <target>Describe el contenido del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Course Localization - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1493670370 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name displayed to course users.</source>
+          <target>Especifica el nombre mostrado a los usuarios del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Course Localization - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Overview List</source>
+          <target>Lista resumen de clientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Control 636392376 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total amount for this customer and source code.</source>
+          <target>Especifica el importe total de este cliente y código de origen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Control Amount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Control 1881986821 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer name.</source>
+          <target>Especifica el nombre del cliente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Control CustomerName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Control 3689535207 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer number.</source>
+          <target>Especifica el número de cliente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Control CustomerNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Control 1016130111 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the summary entry number.</source>
+          <target>Especifica el número de movimiento resumido.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Control EntryNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Control 2578636657 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the summary was created.</source>
+          <target>Especifica cuándo se creó el resumen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Control LastRunDate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Control 3521817716 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the source code.</source>
+          <target>Especifica el código de origen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Control SourceCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Action 15082997 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Summarizes customer ledger entries by source code.</source>
+          <target>Resume los movimientos de clientes por código de origen.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Action ImportRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1996007807 - Action 15082997 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Records</source>
+          <target>Importar registros</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Overview List - Action ImportRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 851667184 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data Access Example</source>
+          <target>Ejemplo de acceso a datos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Data Access Example - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 851667184 - Control 1350041352 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Filter</source>
+          <target>Filtro de cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Data Access Example - Control CustomerFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 851667184 - Control 3689535207 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enter a customer number to retrieve.</source>
+          <target>Introduzca un número de cliente para recuperarlo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Data Access Example - Control CustomerNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 851667184 - Control 3689535207 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target>[NAB: SUGGESTION]N.º de cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Data Access Example - Control CustomerNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 851667184 - Action 2368564272 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Counts customers whose number starts with the entered value.</source>
+          <target>Cuenta los clientes cuyo número comienza por el valor introducido.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Data Access Example - Action CountCustomers - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 851667184 - Action 2368564272 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Count Customers</source>
+          <target>Contar clientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Data Access Example - Action CountCustomers - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 851667184 - Action 1318337321 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Retrieves one customer by its primary key.</source>
+          <target>Recupera un cliente mediante su clave principal.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Data Access Example - Action ShowCustomer - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 851667184 - Action 1318337321 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Find Customer</source>
+          <target>Buscar cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Data Access Example - Action ShowCustomer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 759057969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data Types Card</source>
+          <target>Ficha de tipos de datos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page DataTypesCard - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Expressions Card</source>
+          <target>Ficha de expresiones</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Control 3567459362 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Input</source>
+          <target>Entrada</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Control Input - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Control 151815974 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enter a value for Value1.</source>
+          <target>Introduzca un valor para Valor1.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Control Value1 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Control 151815974 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Value1</source>
+          <target>Valor1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Control Value1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Control 2533693419 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enter a value for Value2.</source>
+          <target>Introduzca un valor para Valor2.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Control Value2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Control 2533693419 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Value2</source>
+          <target>Valor2</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Control Value2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Control 3961040049 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Output</source>
+          <target>Salida</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Control Output - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Control 472338107 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The result of the operation.</source>
+          <target>Resultado de la operación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Control Result - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Control 472338107 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Result</source>
+          <target>Resultado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Control Result - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Action 1561766673 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click to calculate the result.</source>
+          <target>Haga clic para calcular el resultado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Action Execute - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1907416471 - Action 1561766673 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Execute</source>
+          <target>Ejecutar</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Expressions Card - Action Execute - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1393759132 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ficha de jugador CODE</source>
+          <target>Ficha de jugador CODE</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugador CODE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1393759132 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Información del jugador</source>
+          <target>Información del jugador</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugador CODE - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1393759132 - Control 3641927271 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Identificador asignado automáticamente mediante la serie JUGADORES.</source>
+          <target>Identificador asignado automáticamente mediante la serie JUGADORES.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugador CODE - Control ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1393759132 - Control 814966011 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nombre del jugador.</source>
+          <target>Nombre del jugador.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugador CODE - Control Nombre - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1393759132 - Control 2930309378 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posición del jugador.</source>
+          <target>Posición del jugador.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugador CODE - Control Posicion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3349886893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ficha de jugador</source>
+          <target>Ficha de jugador</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugadores - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3349886893 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Información del jugador</source>
+          <target>Información del jugador</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugadores - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3349886893 - Control 3641927271 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Identificador numérico original del jugador.</source>
+          <target>Identificador numérico original del jugador.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugadores - Control ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3349886893 - Control 3641927271 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ID antiguo</source>
+          <target>ID antiguo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugadores - Control ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3349886893 - Control 814966011 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nombre del jugador.</source>
+          <target>Nombre del jugador.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugadores - Control Nombre - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3349886893 - Control 3487418462 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posición del jugador.</source>
+          <target>Posición del jugador.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugadores - Control Posición - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3349886893 - Action 3055990865 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actualiza la información del jugador.</source>
+          <target>Actualiza la información del jugador.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugadores - Action ActualizarEstadisticas - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3349886893 - Action 3055990865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actualizar estadísticas</source>
+          <target>Actualizar estadísticas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha Jugadores - Action ActualizarEstadisticas - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gestor avanzado de presupuestos Alba</source>
+          <target>Gestor avanzado de presupuestos Alba</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - NamedType 3378631471" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CALCULAR</source>
+          <target>[NAB: SUGGESTION]CALCULAR</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - NamedType TextoBotonCalcular</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 3257628715 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Datos del cliente</source>
+          <target>Datos del cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DatosCliente - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 2726740135 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cliente</source>
+          <target>Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control NombreCliente - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 20196842 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tipo de cliente</source>
+          <target>Tipo de cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control TipoCliente - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 154571416 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Datos del presupuesto</source>
+          <target>[NAB: SUGGESTION]Datos del presupuesto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DatosPresupuesto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 2673828796 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cantidad</source>
+          <target>[NAB: SUGGESTION]Cantidad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control Cantidad - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 1959556559 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descuento comercial (%)</source>
+          <target>Descuento comercial (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DescuentoComercial - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 3709611794 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Días de validez</source>
+          <target>Días de validez</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DiasValidez - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 3630510836 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha del presupuesto</source>
+          <target>Fecha del presupuesto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control FechaPresupuesto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 3440566274 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IVA (%)</source>
+          <target>[NAB: SUGGESTION]IVA (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control IVA - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 2756874254 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operación</source>
+          <target>[NAB: SUGGESTION]Operación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control Operacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 3487414363 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Precio unitario</source>
+          <target>[NAB: SUGGESTION]Precio unitario</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control PrecioUnitario - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 3703560442 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gastos de transporte</source>
+          <target>[NAB: SUGGESTION]Gastos de transporte</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control Transporte - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 410191734 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resultado</source>
+          <target>[NAB: SUGGESTION]Resultado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control ResultadoPresupuesto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 1547231190 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Base imponible</source>
+          <target>Base imponible</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control BaseImponible - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 1394728878 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clasificación</source>
+          <target>Clasificación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control Clasificacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 4067144780 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descuento por cliente</source>
+          <target>Descuento por cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DescuentoClienteImporte - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 1987466257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descuento cliente (%)</source>
+          <target>Descuento cliente (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DescuentoClientePorcentaje - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 1070406679 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descuento comercial</source>
+          <target>Descuento comercial</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DescuentoComercialImporte - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 4007653382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descuento por volumen</source>
+          <target>Descuento por volumen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DescuentoVolumenImporte - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 2083786711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descuento volumen (%)</source>
+          <target>Descuento volumen (%)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control DescuentoVolumenPorcentaje - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 3861428606 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha de vencimiento</source>
+          <target>Fecha de vencimiento</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control FechaVencimiento - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 1308638690 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IVA</source>
+          <target>IVA</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control ImporteIVA - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 3973950074 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subtotal</source>
+          <target>Subtotal</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control Subtotal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1438517200 - Control 245426702 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <target>Total</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Gestor presupuestos Alba - Control Total - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instrucciones Repetitivas</source>
+          <target>Instrucciones repetitivas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Control 1047900219 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entrada</source>
+          <target>[NAB: SUGGESTION]Entrada</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Control Entrada - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Control 266910182 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Indica cuántas veces se repetirá el bucle.</source>
+          <target>Indica cuántas veces se repetirá el bucle.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Control NumeroVueltas - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Control 266910182 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Número de vueltas</source>
+          <target>Número de vueltas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Control NumeroVueltas - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Action 281472494 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>BREAK - Detener</source>
+          <target>BREAK - Detener</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Action BucleBreak - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Action 1045789978 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FOR - Ascendente</source>
+          <target>FOR - Ascendente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Action BucleFor - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Action 666419857 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FOR DOWNTO - Descendente</source>
+          <target>FOR DOWNTO - Descendente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Action BucleForDownto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Action 2343609131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FOREACH - Colección</source>
+          <target>FOREACH - Colección</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Action BucleForeach - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Action 2268712774 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>REPEAT - UNTIL</source>
+          <target>REPEAT - UNTIL</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Action BucleRepeat - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 52405809 - Action 1625041862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>WHILE - Mientras</source>
+          <target>WHILE - Mientras</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Instrucciones Repetitivas - Action BucleWhile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1112907055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Address Provider Example</source>
+          <target>Ejemplo de proveedor de direcciones</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Interface Example - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1112907055 - Control 870794884 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Address Selection</source>
+          <target>Selección de dirección</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Interface Example - Control Selection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1112907055 - Control 3040929904 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select the company or private address provider.</source>
+          <target>Seleccione el proveedor de dirección de empresa o privado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Interface Example - Control Destination - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1112907055 - Control 3040929904 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Destination</source>
+          <target>Destino</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Interface Example - Control Destination - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1112907055 - Action 166566735 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calls the selected IAddressProvider implementation.</source>
+          <target>Llama a la implementación IAddressProvider seleccionada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Interface Example - Action ShowAddress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1112907055 - Action 166566735 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Address</source>
+          <target>Mostrar dirección</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Interface Example - Action ShowAddress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3653882560 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Registro control producción</source>
+          <target>[NAB: SUGGESTION]Registro control producción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Lista control producción - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3507978404 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Jugadores CODE</source>
+          <target>Jugadores CODE</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Lista Jugadores CODE - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3507978404 - Control 3641927271 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Identificador asignado automáticamente mediante la serie JUGADORES.</source>
+          <target>Identificador asignado automáticamente mediante la serie JUGADORES.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Lista Jugadores CODE - Control ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3507978404 - Control 814966011 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nombre del jugador.</source>
+          <target>Nombre del jugador.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Lista Jugadores CODE - Control Nombre - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3507978404 - Control 2930309378 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posición del jugador.</source>
+          <target>Posición del jugador.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Lista Jugadores CODE - Control Posicion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Course Card</source>
+          <target>Ficha de curso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 318613646 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Details</source>
+          <target>Detalles</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control Details - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 1090351696 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the course is active.</source>
+          <target>Especifica si el curso está activo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control Active - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 2548703007 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of course.</source>
+          <target>Especifica el tipo de curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control CourseType - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 1637095154 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course duration in days.</source>
+          <target>Especifica la duración del curso en días.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control Duration - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 2157851932 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the instructor code.</source>
+          <target>Especifica el código del instructor.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control InstructorCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 428774278 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the instructor name.</source>
+          <target>Especifica el nombre del instructor.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control InstructorName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 3635338911 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course price.</source>
+          <target>Especifica el precio del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control Price - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target>General</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course code.</source>
+          <target>Especifica el código del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course description.</source>
+          <target>Especifica la descripción del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course name.</source>
+          <target>Especifica el nombre del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Action 348912950 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the resource assigned as instructor.</source>
+          <target>Abre el recurso asignado como instructor.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Action Resource - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Action 348912950 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource</source>
+          <target>Recurso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course Card - Action Resource - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1489540250 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Course List</source>
+          <target>Lista de cursos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1489540250 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course code.</source>
+          <target>[NAB: SUGGESTION]Especifica el código del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course List - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1489540250 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course description.</source>
+          <target>[NAB: SUGGESTION]Especifica la descripción del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course List - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1489540250 - Control 428774278 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the instructor name.</source>
+          <target>[NAB: SUGGESTION]Especifica el nombre del instructor.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course List - Control InstructorName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1489540250 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course name.</source>
+          <target>[NAB: SUGGESTION]Especifica el nombre del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course List - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1489540250 - Control 3635338911 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course price.</source>
+          <target>[NAB: SUGGESTION]Especifica el precio del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page ML Course List - Control Price - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 38519349 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Multilanguage Example</source>
+          <target>Ejemplo de varios idiomas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Multilanguage Example - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 38519349 - NamedType 1286919902" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Welcome to the course catalog.</source>
+          <target>Bienvenido al catálogo de cursos.</target>
+          <note from="Developer" annotates="general" priority="2">Greeting shown on the multilanguage example page.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Multilanguage Example - NamedType WelcomeTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 38519349 - Control 1358710565 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation</source>
+          <target>Traducción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Multilanguage Example - Control Translation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 38519349 - Control 3614794219 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Displays a translatable label.</source>
+          <target>Muestra una etiqueta traducible.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Multilanguage Example - Control WelcomeMessage - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 38519349 - Control 3614794219 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Welcome Message</source>
+          <target>Mensaje de bienvenida</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Multilanguage Example - Control WelcomeMessage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Address Provider Exercise</source>
+          <target>Ejercicio de proveedores de direcciones</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Control 870794884 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Address Selection</source>
+          <target>[NAB: SUGGESTION]Selección de dirección</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Control Selection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Control 3466748865 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select which address provider to use.</source>
+          <target>Seleccione qué proveedor de dirección utilizar.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Control SendTo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Control 3466748865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send To</source>
+          <target>Enviar a</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Control SendTo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Action 1306239356 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select the private address implementation.</source>
+          <target>Seleccione la implementación de dirección privada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Action SendToHome - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Action 1306239356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send to Home</source>
+          <target>Enviar a domicilio</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Action SendToHome - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Action 1244763986 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select the company address implementation.</source>
+          <target>Seleccione la implementación de dirección de empresa.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Action SendToWork - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Action 1244763986 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send to Work</source>
+          <target>Enviar al trabajo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Action SendToWork - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Action 166566735 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Displays the address from the selected implementation.</source>
+          <target>Muestra la dirección de la implementación seleccionada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Action ShowAddress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3244626742 - Action 166566735 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Address</source>
+          <target>[NAB: SUGGESTION]Mostrar dirección</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page My Address - Action ShowAddress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Course Details</source>
+          <target>Detalles del curso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Control 318613646 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Course Details</source>
+          <target>Detalles del curso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Control Details - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Control 1637095154 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the duration in days.</source>
+          <target>Especifica la duración en días.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Control Duration - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Control 3635338911 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course price.</source>
+          <target>[NAB: SUGGESTION]Especifica el precio del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Control Price - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General Information</source>
+          <target>Información general</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique course code.</source>
+          <target>[NAB: SUGGESTION]Especifica el código único del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Describes the course.</source>
+          <target>Describe el curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course name.</source>
+          <target>[NAB: SUGGESTION]Especifica el nombre del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Action 768451573 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the list of courses.</source>
+          <target>Abre la lista de cursos.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Action OpenCourseList - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1435318124 - Action 768451573 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Course List</source>
+          <target>Abrir lista de cursos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Page Concepts Example - Action OpenCourseList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 604568938 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Jugadores</source>
+          <target>Jugadores</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Pagina Jugadores - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 604568938 - Control 3641927271 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ID antiguo</source>
+          <target>[NAB: SUGGESTION]ID antiguo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Pagina Jugadores - Control ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 604568938 - Action 3055990865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Actualizar estadísticas</source>
+          <target>[NAB: SUGGESTION]Actualizar estadísticas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Pagina Jugadores - Action ActualizarEstadisticas - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Statements Card</source>
+          <target>Ficha de instrucciones</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Control 1047900219 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entrada</source>
+          <target>[NAB: SUGGESTION]Entrada</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Control Entrada - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Control 2979523811 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce la dificultad del curso, del 1 al 10.</source>
+          <target>Introduzca la dificultad del curso, del 1 al 10.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Control Dificultad - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Control 2979523811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dificultad</source>
+          <target>Dificultad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Control Dificultad - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Control 3483483006 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salida</source>
+          <target>Salida</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Control Salida - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Control 1578621220 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Muestra el nivel de dificultad del curso.</source>
+          <target>Muestra el nivel de dificultad del curso.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Control Nivel - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Control 1578621220 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nivel</source>
+          <target>Nivel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Control Nivel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Control 462905466 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Muestra la formación recomendada.</source>
+          <target>Muestra la formación recomendada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Control Sugerencia - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 293005862 - Control 462905466 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sugerencia</source>
+          <target>Sugerencia</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Statements Card - Control Sugerencia - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480238065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Course Extension Details</source>
+          <target>Detalles de la extensión del curso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Extension Example - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480238065 - Control 2623103052 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Base Course</source>
+          <target>Curso base</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Extension Example - Control BaseCourse - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480238065 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course code from the base table.</source>
+          <target>Especifica el código del curso de la tabla base.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Extension Example - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480238065 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the course name from the base table.</source>
+          <target>Especifica el nombre del curso de la tabla base.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Extension Example - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480238065 - Control 2763766054 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fields Added by the Extension</source>
+          <target>Campos añadidos por la extensión</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Extension Example - Control ExtendedCourse - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480238065 - Control 1623047485 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the difficulty added by the table extension.</source>
+          <target>Especifica la dificultad añadida por la extensión de tabla.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Extension Example - Control Difficulty - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480238065 - Control 3138923317 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the passing rate added by the table extension.</source>
+          <target>Especifica el porcentaje de aprobación añadido por la extensión de tabla.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Table Extension Example - Control PassingRate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2039522095 - Action 306520918 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2286131593">
+          <source>Consulta el historial de controles de la orden seleccionada.</source>
+          <target>Consulta el historial de controles de la orden seleccionada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Control orden producción - Action ConsultarControlesProduccion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2039522095 - Action 306520918 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2286131593">
+          <source>Consultar controles</source>
+          <target>Consultar controles</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Control orden producción - Action ConsultarControlesProduccion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2039522095 - Action 173766597 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2286131593">
+          <source>Comprueba los datos de producción y registra el resultado del control.</source>
+          <target>Comprueba los datos de producción y registra el resultado del control.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Control orden producción - Action ValidarOrdenProduccion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2039522095 - Action 173766597 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2286131593">
+          <source>Validar orden producción</source>
+          <target>Validar orden de producción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Control orden producción - Action ValidarOrdenProduccion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Action 1669337154 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Calcula el presupuesto de formación del empleado.</source>
+          <target>Calcula el presupuesto de formación del empleado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Action CalcularPresupuesto - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Action 1669337154 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Calcular presupuesto</source>
+          <target>Calcular presupuesto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Action CalcularPresupuesto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Action 2404241461 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Muestra un resumen de la formación del empleado.</source>
+          <target>Muestra un resumen de la formación del empleado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Action MostrarResumen - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Action 2404241461 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Mostrar resumen</source>
+          <target>Mostrar resumen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Action MostrarResumen - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Action 1822100867 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Comprueba que los datos de formación sean correctos.</source>
+          <target>Comprueba que los datos de formación sean correctos.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Action ValidarFormacion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Action 1822100867 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Validar formación</source>
+          <target>Validar formación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Action ValidarFormacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Control 1665964656 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Formación</source>
+          <target>Formación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Control Formacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Control 1089168549 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Indica la fecha de la última evaluación.</source>
+          <target>Indica la fecha de la última evaluación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Control Fecha última evaluación - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Control 3986765217 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Indica las horas de formación realizadas.</source>
+          <target>Indica las horas de formación realizadas.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Control Horas formación - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Control 2508197940 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Indica el nivel de formación del empleado.</source>
+          <target>Indica el nivel de formación del empleado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Control Nivel formación - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Control 2274625787 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Muestra el presupuesto calculado para el empleado.</source>
+          <target>Muestra el presupuesto calculado para el empleado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Control Presupuesto formación - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3730540807 - Control 1145658947 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 866835530">
+          <source>Indica la puntuación obtenida en la evaluación, de 0 a 10.</source>
+          <target>Indica la puntuación obtenida en la evaluación, de 0 a 10.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha empleados formación - Control Puntuación evaluación - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 312561715 - Control 2317913056 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Producción</source>
+          <target>Producción</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha producto producción - Control Produccion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 312561715 - Control 2139880716 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Indica el coste objetivo por unidad.</source>
+          <target>Indica el coste objetivo por unidad.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha producto producción - Control Coste objetivo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 312561715 - Control 2402139245 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Indica si el producto debe controlarse mediante lotes.</source>
+          <target>Indica si el producto debe controlarse mediante lotes.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha producto producción - Control Lote obligatorio - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 312561715 - Control 2745947485 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Indica si el producto se fabrica internamente.</source>
+          <target>Indica si el producto se fabrica internamente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha producto producción - Control Producto fabricado - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 312561715 - Control 70075015 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Indica el tiempo estimado de fabricación por unidad.</source>
+          <target>Indica el tiempo estimado de fabricación por unidad.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Ficha producto producción - Control Tiempo fabricación estimado - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2880217117 - Control 3986765217 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 272934828">
+          <source>Muestra las horas de formación del empleado.</source>
+          <target>Muestra las horas de formación del empleado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Lista empleados formación - Control Horas formación - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2880217117 - Control 2508197940 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 272934828">
+          <source>Muestra el nivel de formación del empleado.</source>
+          <target>Muestra el nivel de formación del empleado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Lista empleados formación - Control Nivel formación - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2880217117 - Control 2274625787 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 272934828">
+          <source>Muestra el presupuesto de formación del empleado.</source>
+          <target>Muestra el presupuesto de formación del empleado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Lista empleados formación - Control Presupuesto formación - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 250015302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1309625788">
+          <source>Training Details</source>
+          <target>Detalles de formación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ML Course Card Extension - Control TrainingDetails - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 2074355854 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1309625788">
+          <source>Specifies the course difficulty from 1 to 10.</source>
+          <target>Especifica la dificultad del curso, de 1 a 10.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ML Course Card Extension - Control MLDifficulty - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1309625788 - Control 3402576414 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1309625788">
+          <source>Specifies the passing rate percentage.</source>
+          <target>Especifica el porcentaje de aprobación.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ML Course Card Extension - Control MLPassingRate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2966919148 - Field 1089168549 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1498446062">
+          <source>Fecha de última evaluación</source>
+          <target>Fecha de última evaluación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Empleados formación - Field Fecha última evaluación - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2966919148 - Field 3986765217 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1498446062">
+          <source>Horas de formación</source>
+          <target>Horas de formación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Empleados formación - Field Horas formación - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2966919148 - Field 2508197940 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1498446062">
+          <source>Nivel de formación</source>
+          <target>Nivel de formación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Empleados formación - Field Nivel formación - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2966919148 - Field 2274625787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1498446062">
+          <source>Presupuesto de formación</source>
+          <target>Presupuesto de formación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Empleados formación - Field Presupuesto formación - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2966919148 - Field 1145658947 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1498446062">
+          <source>Puntuación de evaluación</source>
+          <target>Puntuación de evaluación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Empleados formación - Field Puntuación evaluación - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 1430952462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 653382568">
+          <source>Difficulty</source>
+          <target>Dificultad</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ML Course Extension - Field ML Difficulty - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Field 3901439526 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 653382568">
+          <source>Passing Rate</source>
+          <target>Porcentaje de aprobación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ML Course Extension - Field ML Passing Rate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 653382568 - Change 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 653382568">
+          <source>Course Description</source>
+          <target>Descripción del curso</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension ML Course Extension - Change Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2775839440 - Field 2139880716 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3276313895">
+          <source>Coste objetivo</source>
+          <target>Coste objetivo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Producto producción - Field Coste objetivo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2775839440 - Field 2402139245 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3276313895">
+          <source>Lote obligatorio</source>
+          <target>Lote obligatorio</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Producto producción - Field Lote obligatorio - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2775839440 - Field 2745947485 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3276313895">
+          <source>Producto fabricado</source>
+          <target>Producto fabricado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Producto producción - Field Producto fabricado - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2775839440 - Field 70075015 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3276313895">
+          <source>Tiempo fabricación estimado</source>
+          <target>Tiempo estimado de fabricación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Producto producción - Field Tiempo fabricación estimado - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2900832990 - EnumValue 3133801257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company</source>
+          <target>Empresa</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Address Destination - EnumValue Company - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2900832990 - EnumValue 3064074535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Private</source>
+          <target>Privado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Address Destination - EnumValue Private - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2827249175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Colores</source>
+          <target>Colores</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Color - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2827249175 - EnumValue 3487568930 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Azul</source>
+          <target>Azul</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Color - EnumValue Blue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2827249175 - EnumValue 2899644277 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Verde</source>
+          <target>Verde</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Color - EnumValue Green - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2827249175 - EnumValue 3750225965 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rojo</source>
+          <target>Rojo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Color - EnumValue Red - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2508197940 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nivel de formación</source>
+          <target>Nivel de formación</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Nivel formación - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2508197940 - EnumValue 3748093980 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Avanzado</source>
+          <target>Avanzado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Nivel formación - EnumValue Avanzado - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2508197940 - EnumValue 1028011655 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Básico</source>
+          <target>Básico</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Nivel formación - EnumValue Basico - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2508197940 - EnumValue 1075193490 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Intermedio</source>
+          <target>Intermedio</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Nivel formación - EnumValue Intermedio - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
 </xliff>
